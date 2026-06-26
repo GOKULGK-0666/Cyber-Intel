@@ -1,0 +1,6 @@
+{
+  "name": "Aegis Cyber Intelligence",
+  "description": "Cybersecurity Superintelligence Platform with AI-guided pentesting, expert agents, and game-theoretic strategy console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["AI-Guided Pentesting", "Game-Theoretic Security", "Multi-Agent Orchestration"]
+}
